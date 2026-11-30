@@ -1,6 +1,6 @@
 # Scratch
 
-![Scratch, with a note that is still there](docs/screenshot.png)
+![Write it. Close it. Still here.](docs/demo.png)
 
 One note. It saves itself as you type, and it is still there the next time you open Scratch. The window and the `scratch` command share that note. It never touches a file you already have.
 
