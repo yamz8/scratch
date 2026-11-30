@@ -1,0 +1,17 @@
+{
+  "%Ln words": { "one": "%Ln ord", "other": "%Ln ord" },
+  "&Quit anyway": "&Afslut alligevel",
+  "&Stay": "&Bliv",
+  "Close": "Luk",
+  "Could not read the note.": "Kunne ikke læse noten.",
+  "Could not save the note.": "Kunne ikke gemme noten.",
+  "Jot something down": "Skriv noget ned",
+  "Quit": "Afslut",
+  "Quitting now loses what you just wrote. The note on disk was left as it was.": "Afslutter du nu, mister du det, du lige skrev. Noten på disken blev ikke ændret.",
+  "Saved": "Gemt",
+  "Shortcuts": "Genveje",
+  "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "The note is not valid text.": "Noten er ikke gyldig tekst.",
+  "The note saves itself.": "Noten gemmer sig selv.",
+  "The note was not saved": "Noten blev ikke gemt"
+}

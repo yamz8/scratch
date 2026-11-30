@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Scratch
+Name[da]=Scratch
+Comment=A note that stays
+Comment[da]=En note der bliver liggende
+Exec=scratch
+Icon=scratch
+Terminal=false
+Categories=Utility;
+Keywords=note;scratchpad;jot;
+StartupWMClass=scratch

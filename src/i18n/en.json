@@ -1,0 +1,17 @@
+{
+  "%Ln words": { "one": "%Ln word", "other": "%Ln words" },
+  "&Quit anyway": "&Quit anyway",
+  "&Stay": "&Stay",
+  "Close": "Close",
+  "Could not read the note.": "Could not read the note.",
+  "Could not save the note.": "Could not save the note.",
+  "Jot something down": "Jot something down",
+  "Quit": "Quit",
+  "Quitting now loses what you just wrote. The note on disk was left as it was.": "Quitting now loses what you just wrote. The note on disk was left as it was.",
+  "Saved": "Saved",
+  "Shortcuts": "Shortcuts",
+  "Show or hide the shortcuts": "Show or hide the shortcuts",
+  "The note is not valid text.": "The note is not valid text.",
+  "The note saves itself.": "The note saves itself.",
+  "The note was not saved": "The note was not saved"
+}
